@@ -16,7 +16,7 @@ const Contact = () => {
 						<p className="section-description">I'm intrested in building scalable, accessible and high-performance web applications.</p>
 					</div>
 					<Row className="contact__flex">
-						<Col xl={9} lg={9} md={12} sm={12} xs={12} className="contact__flex-item">
+						<Col xl={8} lg={9} md={6} sm={12} xs={12} className="contact__flex-item">
 							<div className="contact__grid">
 								<div className="contact__grid-item">
 									<div className="icon"><FontAwesomeIcon icon={faLinkedin} /></div>
@@ -48,7 +48,7 @@ const Contact = () => {
 								</div>
 							</div>
 						</Col>
-						<Col xl={3} lg={3} md={12} sm={12} xs={12} className="contact__flex-item">
+						<Col xl={4} lg={3} md={6} sm={12} xs={12} className="contact__flex-item">
 							<img className="contact__image" src={hero} alt="Laptop displaying code" loading="lazy" decoding="async" width="600" height="300" />
 						</Col>
 					</Row>

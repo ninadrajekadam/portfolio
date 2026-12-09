@@ -70,7 +70,7 @@
 		width: 100%;
 		height: auto;
 	}
-	@include respond-max(md) {
+	@include respond-max(lg) {
 		&__grid {
 			gap: $spacing-5 $spacing-4;
 			grid-template-columns: repeat(1, minmax(min(100%, 220px), 1fr));
