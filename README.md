@@ -13,6 +13,7 @@ A responsive personal portfolio for **Ninad Kadam**, Senior Software Engineer. I
 - Below-the-fold sections are lazy-loaded as they approach the viewport.
 - Smooth section navigation that does not add anchor fragments to the URL.
 - Active navigation state tracks the current section while scrolling.
+- Hero and footer social links show theme-aware tooltips on hover and keyboard focus.
 - Subtle entrance and interaction animations, with reduced-motion support.
 - Portfolio and experience details maintained in local data files.
 

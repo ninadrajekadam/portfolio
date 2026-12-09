@@ -19,7 +19,7 @@ const Hero = () => {
           <div className="hero__item hero__content">
             <p className="hero__subtitle">Hello, I'm</p>
             <h1 className="hero__title">NINAD KADAM</h1>
-            <p className="hero__role">Senior Software Engineer</p>
+            <p className="hero__role">Senior Software Developer</p>
             <ul className="hero__skill">
               {
                 skills.map((skill, index) => (
@@ -36,13 +36,13 @@ const Hero = () => {
               <a href="#contact" className="hero__contact" onClick={(event) => scrollToSection(event, 'contact')}><FontAwesomeIcon icon={faMobile} aria-hidden="true" /> Contact Me</a>
             </div>
             <div className="hero__links">
-              <a href="https://github.com/ninadrajekadam" className="hero__link" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+              <a href="https://github.com/ninadrajekadam" className="hero__link" target="_blank" rel="noopener noreferrer" aria-label="GitHub" data-tooltip="GitHub">
                 <FontAwesomeIcon icon={faGithub} aria-hidden="true" />
               </a>
-              <a href="https://in.linkedin.com/in/ninadrajekadam" className="hero__link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+              <a href="https://in.linkedin.com/in/ninadrajekadam" className="hero__link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" data-tooltip="LinkedIn">
                 <FontAwesomeIcon icon={faLinkedin} aria-hidden="true" />
               </a>
-              <a href="mailto:tech.ninadkadam@gmail.com" className="hero__link" aria-label="Send email">
+              <a href="mailto:tech.ninadkadam@gmail.com" className="hero__link" aria-label="Send email" data-tooltip="Send email">
                 <FontAwesomeIcon icon={faEnvelope} aria-hidden="true" />
               </a>
             </div>

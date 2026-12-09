@@ -112,14 +112,14 @@
 	&__job-title {
 		margin-bottom: $spacing-2;
 		color: var(--color-text-primary);
-		font-size: $font-size-lg;
+		font-size: $font-size-md;
 		font-weight: $font-weight-bold;
 		line-height: $line-height-tight;
 	}
 	&__company {
 		margin-bottom: $spacing-4;
 		color: var(--color-text-secondary);
-		font-size: $font-size-sm;
+		font-size: $font-size-xs;
 		font-weight: $font-weight-semibold;
 	}
 	&__desc {

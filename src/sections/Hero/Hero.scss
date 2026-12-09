@@ -86,7 +86,34 @@
 	}
 	&__link {
 		@include icon-box(40px, $radius-md);
+		position: relative;
 		font-size: $font-size-lg;
+
+		&::after {
+			position: absolute;
+			bottom: calc(100% + $spacing-2);
+			left: 50%;
+			padding: $spacing-1 $spacing-2;
+			border: 1px solid var(--color-border);
+			border-radius: $radius-sm;
+			background: var(--color-bg-secondary);
+			box-shadow: var(--card-shadow);
+			color: var(--color-text-primary);
+			content: attr(data-tooltip);
+			font-size: $font-size-xs;
+			line-height: $line-height-normal;
+			white-space: nowrap;
+			opacity: 0;
+			pointer-events: none;
+			transform: translate(-50%, $spacing-1);
+			transition: opacity $transition-fast, transform $transition-fast;
+		}
+
+		&:hover::after,
+		&:focus-visible::after {
+			opacity: 1;
+			transform: translate(-50%, 0);
+		}
 	}
 	&__image {
 		@include portfolio-enter(240ms);

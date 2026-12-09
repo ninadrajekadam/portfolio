@@ -8,8 +8,8 @@ import "./Footer.scss";
 
 const Footer = () => {
 	const footerLinks = [
-		{ icon: faGithub, url: "https://github.com/ninadrajekadam", label: "GitHub profile" },
-		{ icon: faLinkedin, url: "https://in.linkedin.com/in/ninadrajekadam", label: "LinkedIn profile" },
+		{ icon: faGithub, url: "https://github.com/ninadrajekadam", label: "GitHub" },
+		{ icon: faLinkedin, url: "https://in.linkedin.com/in/ninadrajekadam", label: "LinkedIn" },
 		{ icon: faEnvelope, url: "mailto:tech.ninadkadam@gmail.com", label: "Send email" },
 	];
 	return (
@@ -30,7 +30,7 @@ const Footer = () => {
 								{
 									footerLinks.map((link, index) => (
 										<li className="footer__social-item" key={index}>
-											<a href={link.url} className="footer__social-link" target="_blank" rel="noopener noreferrer" aria-label={link.label}><FontAwesomeIcon icon={link.icon} aria-hidden="true" /></a>
+											<a href={link.url} className="footer__social-link" target="_blank" rel="noopener noreferrer" aria-label={link.label} data-tooltip={link.label}><FontAwesomeIcon icon={link.icon} aria-hidden="true" /></a>
 										</li>
 									))
 								}

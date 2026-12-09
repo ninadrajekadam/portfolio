@@ -47,7 +47,7 @@ const About = () => {
 					<div className="about__flex">
 						<div className="about__item section-heading">
 							<h2 className="section-title">Crafting Digital Experiences with Code & Creativity</h2>
-							<p className="section-description">I'm a Senior Software Engineer with a strong foundation in front-end and backend development. I specialize in React.js, Node.js, JavaScript, Express.js & MongoDB, and have worked on enterprise-grade applications in banking, healthcare and finance domains. I focus on clean architecture, performance, accessibility and delivering user-centric solutions.</p>
+							<p className="section-description">I'm a Senior Software Developer with a strong foundation in front-end and backend development. I specialize in React.js, Node.js, JavaScript, Express.js & MongoDB, and have worked on enterprise-grade applications in banking, healthcare and finance domains. I focus on clean architecture, performance, accessibility and delivering user-centric solutions.</p>
 						</div>
 						<div className="about__item">
 							{

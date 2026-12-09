@@ -22,14 +22,14 @@ const Contact = () => {
 									<div className="icon"><FontAwesomeIcon icon={faLinkedin} /></div>
 									<div className="info">
 										<h3 className="info-title">LinkedIn</h3>
-										<a className="info-text" href="https://www.linkedin.com/in/ninad-kadam/" target="_blank" rel="noopener noreferrer">linkedin.com/in/ninad-kadam/</a>
+										<a className="info-text" href="https://in.linkedin.com/in/ninadrajekadam" target="_blank" rel="noopener noreferrer">linkedin.com/in/ninadrajekadam/</a>
 									</div>
 								</div>
 								<div className="contact__grid-item">
 									<div className="icon"><FontAwesomeIcon icon={faGithub} /></div>
 									<div className="info">
 										<h3 className="info-title">GitHub</h3>
-										<a className="info-text" href="https://github.com/ninad-kadam" target="_blank" rel="noopener noreferrer">github.com/ninad-kadam</a>
+										<a className="info-text" href="https://github.com/ninadrajekadam/" target="_blank" rel="noopener noreferrer">github.com/ninadrajekadam/</a>
 									</div>
 								</div>
 								<div className="contact__grid-item">
